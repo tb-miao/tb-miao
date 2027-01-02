@@ -1,91 +1,95 @@
 <div align="center">
-  
-<img width="51%" src="https://readme-typing-svg.herokuapp.com?center=true&lines=Ciallo～(∠・ω<+)⌒☆&font=Fira+Code&weight=420&color=ACEGGECA&duration=1234&pause=4321" alt="Holá~"/>
-  
-  <table style="background: linear-gradient(135deg, #ffeef8 0%, #fff0f5 30%, #ffe4e1 60%, #f8e1ff 100%); border-radius: 25px; box-shadow: 0 12px 40px rgba(255, 182, 193, 0.4), inset 0 0 20px rgba(255, 255, 255, 0.5); padding: 25px; border: 3px solid #ffc0cb;">
-    <tr>
-      <td width="35%" align="center">
-        <div style="position: relative; display: inline-block;">
-          <!-- 光环动画效果 -->
-          <div style="position: absolute; top: -8px; left: -8px; right: -8px; bottom: -8px; background: linear-gradient(45deg, #ffb6c1, #ffc0cb, #ff69b4, #ff1493, #da70d6, #ba55d3); border-radius: 50%; z-index: -1; animation: rainbow 3s linear infinite;"></div>
-          <img src="https://avatars.githubusercontent.com/u/172878250?v=4" width="150" style="border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 20px rgba(255, 105, 180, 0.5);" alt="头像" />
-        </div>
-        <div style="margin-top: 15px; font-size: 14px; color: #ff69b4;">
-          ✨ 💕 🎀 💕 ✨<br>
-          <span style="font-size: 12px;">(๑°o°๑)</span>
-        </div>
-      </td>
-      <td width="65%" style="padding-left: 25px;">
-        <div style="background: rgba(255, 255, 255, 0.85); border-radius: 20px; padding: 20px; border: 3px dashed #ffb6c1; box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);">
-          <h3 style="color: #ff69b4; margin: 0 0 12px 0; text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.6); font-size: 20px;">
-            🎀 YeizelNylo 🎀
-          </h3>
-          <p style="color: #db7093; line-height: 2; margin: 0; font-size: 15px;">
-            🌸 你好，雜魚~
-          </p>
-        </div>
-      </td>
-    </tr>
-  </table>
-  
-  <!-- 底部装饰 -->
-  <div style="margin-top: 15px; color: #ffb6c1; font-size: 16px;">
-    · 🌸 · 🎀 · 🌸 · 🎀 · 🌸 · 🎀 · 🌸 ·
-  </div>
 
-  <!-- 网站链接 -->
-  <div style="margin-top: 20px; background: linear-gradient(90deg, #ffeef8, #fff0f5, #ffeef8); padding: 15px 30px; border-radius: 25px; border: 2px dashed #ff69b4; display: inline-block;">
-    <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
-      🌐 我的网站列表 | My Website List <br>
-      <a href="https://www.yeizny.cn" target="_blank" rel="noopener">个人主页</a><br>
-      <span style="color: #ff69b4; font-size: 14px;">（All Zh-cn）</span>
-    </span><br>
-    <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
-      🌐 社交账号 | Social Media Account <br>
-      <p>在左侧。。。。</p>
-    </span>
-  </div>
-  
+<img width="51%" src="https://readme-typing-svg.demolab.com?center=true&lines=Ciallo%EF%BD%9E(%E2%88%A0%E3%83%BB%CF%89%3C+)%E2%8C%92%E2%98%86&font=Fira+Code&weight=420&color=FF69B4&duration=1234&pause=4321" alt="Holá~"/>
+
+<br>
+
+<table>
+  <tr>
+    <td width="32%" align="center">
+      <img src="https://avatars.githubusercontent.com/u/172878250?v=4" width="150" alt="avatar" />
+      <br>
+      <sub style="color:#ff69b4;">✨ 💕 🎀 💕 ✨</sub><br>
+      <sub style="color:#db7093;">(๑°o°๑)</sub>
+    </td>
+    <td width="68%" align="left">
+      <h3 style="color:#ff69b4; margin:0 0 10px 0;">🎀 YeizelNylo 🎀</h3>
+      <p style="color:#db7093; line-height:1.9; margin:0; font-size:15px;">
+        🌸 你好!<br>
+        我的名字：夜瑗，YeizelNylo是我的英文名AvA<br>
+        欢迎来到我的 GitHub 主页，这里记录着我敲过的每一行代码和追过的每一季新番。
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- 网站 & 社交 -->
+<table>
+  <tr>
+    <td align="center">
+      <b style="color:#ff69b4;">🌐 我的网站 | Website</b><br><br>
+      <a href="https://www.yeizny.cn">
+        <img src="https://img.shields.io/badge/个人主页-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="个人主页" />
+      </a>
+      <img src="https://img.shields.io/badge/All_Zh--cn-FFB6C1?style=for-the-badge" alt="All Zh-cn" />
+    </td>
+    <td align="center">
+      <b style="color:#ff69b4;">📮 社交账号 | Social</b><br><br>
+      <p>看左侧 。。。</p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<img src="./assets/images/sakura.webp" width="30" alt="sakura"> <img src="./assets/images/sakura.webp" width="30" alt="sakura"> <img src="./assets/images/sakura.webp" width="30" alt="sakura">
+
 </div>
-<div align="center" style="margin: 25px 0;">
-  <img src="./assets/images/sakura.webp" width="30" alt="sakura">
-  <img src="./assets/images/sakura.webp" width="30" alt="sakura">
-  <img src="./assets/images/sakura.webp" width="30" alt="sakura">
-</div>
+
+---
 
 <div align="center">
 
 ## 📊 数据 | Stats
 
-
-
 <picture>
-  <img src="./github-metrics.svg" alt="Metrics">
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg">
+  <img src="./github-metrics.svg" alt="Metrics" />
 </picture>
 
-<!-- GitHub 统计卡片 -->
-<div style="margin: 15px 0;">
-   <img src="https://streak-stats.demolab.com/?user=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="streak stats" />
-  <img src="https://grs.yeizny.cn/api?username=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="tb-miao's GitHub stats" />
-  <img src="https://grs.yeizny.cn/api/top-langs/?username=tb-miao&layout=pie&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&text_color=db7093&border_color=ffc0cb" alt="top lang" />
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://streak-stats.demolab.com/?user=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="streak stats" />
+    </td>
+    <td align="center">
+      <img src="https://grs.yeizny.cn/api?username=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="tb-miao's GitHub stats" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://grs.yeizny.cn/api/top-langs/?username=tb-miao&layout=pie&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&text_color=db7093&border_color=ffc0cb" alt="top lang" />
+    </td>
+  </tr>
+</table>
+
+<br>
 
 <!-- 活动图表 -->
-<div style="margin: 15px 0; background: linear-gradient(135deg, #fff0f5, #ffe4e1); border-radius: 15px; padding: 10px; border: 2px solid #ffc0cb;">
-  <img src="https://grag.yeizny.cn/graph?username=tb-miao&theme=pink&custom_title=✨%20我的%20GitHub%20活动%20✨&radius=30&height=250&bg_color=fff0f5&color=ff69b4&line=ff1493&point=da70d6&area=true" alt="activity graph" />
-</div>
+<img src="https://grag.yeizny.cn/graph?username=tb-miao&theme=pink&custom_title=%E2%9C%A8%20%E6%88%91%E7%9A%84%20GitHub%20%E6%B4%BB%E5%8A%A8%20%E2%9C%A8&radius=30&height=250&bg_color=fff0f5&color=ff69b4&line=ff1493&point=da70d6&area=true" alt="activity graph" />
 
-<!-- 装饰分隔线 -->
-<div align="center" style="margin: 20px 0; color: #ffb6c1; font-size: 18px;">
-  · 🌸 · 🎀 · 📊 · 🎀 · 🌸 ·
-</div>
+<br><br>
 
+<span style="color:#ffb6c1; font-size:18px;">· 🌸 · 🎀 · 📊 · 🎀 · 🌸 ·</span>
 
-<!-- 底部装饰 -->
-<div align="center" style="margin: 15px 0; color: #ffb6c1;">
-  <img src="./assets/images/sakura.webp" width="25" alt="sakura">
-  <img src="./assets/images/sakura.webp" width="25" alt="sakura">
-  <img src="./assets/images/sakura.webp" width="25" alt="sakura">
-</div>
+<br><br>
+
+<img src="./assets/images/sakura.webp" width="25" alt="sakura"> <img src="./assets/images/sakura.webp" width="25" alt="sakura"> <img src="./assets/images/sakura.webp" width="25" alt="sakura">
+
+<br><br>
 
 ![](https://count.getloli.com/get/@tb-miao?theme=moebooru)
+
+</div>
