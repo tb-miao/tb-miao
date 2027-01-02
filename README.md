@@ -46,7 +46,6 @@
     <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
       🌐 社交账号 | Social Media Account <br>
       <a href="https://github.com/tb-miao" style="color: #ff1493; text-decoration: none; font-size: 18px;">Github_tb-miao(YeizelNylo)</a><br>
-      <a href="https://github.com/yeizelztxxm" style="color: #ff1493; text-decoration: none; font-size: 18px;">Github_yeizelztxxm</a><br>
       <a href="https://space.bilibili.com/3546708996786634" style="color: #ff1493; text-decoration: none; font-size: 18px;">bilibili_YeizelNylo（夜瑗)</a>
     </span>
   </div>
@@ -71,13 +70,13 @@
 <!-- GitHub 统计卡片 -->
 <div style="margin: 15px 0;">
    <img src="https://streak-stats.demolab.com/?user=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="streak stats" />
-  <img src="https://grs.tbmiao.dpdns.org/api?username=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="tb-miao's GitHub stats" />
-  <img src="https://grs.tbmiao.dpdns.org/api/top-langs/?username=tb-miao&layout=pie&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&text_color=db7093&border_color=ffc0cb" alt="top lang" />
+  <img src="https://grs.yeizny.cn/api?username=tb-miao&show_icons=true&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&icon_color=ff1493&text_color=db7093&border_color=ffc0cb" alt="tb-miao's GitHub stats" />
+  <img src="https://grs.yeizny.cn/api/top-langs/?username=tb-miao&layout=pie&theme=radical&bg_color=30,fff0f5,ffe4e1&title_color=ff69b4&text_color=db7093&border_color=ffc0cb" alt="top lang" />
 </div>
 
 <!-- 活动图表 -->
 <div style="margin: 15px 0; background: linear-gradient(135deg, #fff0f5, #ffe4e1); border-radius: 15px; padding: 10px; border: 2px solid #ffc0cb;">
-  <img src="https://github-readme-activity-graph.baiwumm.com/graph?username=tb-miao&theme=pink&custom_title=✨%20我的%20GitHub%20活动%20✨&radius=30&height=250&bg_color=fff0f5&color=ff69b4&line=ff1493&point=da70d6&area=true" alt="activity graph" />
+  <img src="https://grag.yeizny.cn/graph?username=tb-miao&theme=pink&custom_title=✨%20我的%20GitHub%20活动%20✨&radius=30&height=250&bg_color=fff0f5&color=ff69b4&line=ff1493&point=da70d6&area=true" alt="activity graph" />
 </div>
 
 <!-- 装饰分隔线 -->
