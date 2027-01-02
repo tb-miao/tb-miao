@@ -36,12 +36,9 @@
   <!-- 网站链接 -->
   <div style="margin-top: 20px; background: linear-gradient(90deg, #ffeef8, #fff0f5, #ffeef8); padding: 15px 30px; border-radius: 25px; border: 2px dashed #ff69b4; display: inline-block;">
     <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
-      🌐 我的网站 | My Website <br>
+      🌐 我的网站列表 | My Website List <br>
+      <a href="https://www.yeizny.cn" target="_blank" rel="noopener">个人主页</a><br>
       <span style="color: #ff69b4; font-size: 14px;">（All Zh-cn）</span>
-    </span><br>
-    <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
-      🌐 我的个人主页 | My home page <br>
-      <span style="color: #ff69b4; font-size: 14px;">（zh-cn）</span>
     </span><br>
     <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
       🌐 社交账号 | Social Media Account <br>
