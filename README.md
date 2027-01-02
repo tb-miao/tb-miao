@@ -42,8 +42,7 @@
     </span><br>
     <span style="color: #ff69b4; font-size: 16px; font-weight: bold;">
       🌐 社交账号 | Social Media Account <br>
-      <a href="https://github.com/tb-miao" style="color: #ff1493; text-decoration: none; font-size: 18px;">Github_tb-miao(YeizelNylo)</a><br>
-      <a href="https://space.bilibili.com/3546708996786634" style="color: #ff1493; text-decoration: none; font-size: 18px;">bilibili_YeizelNylo（夜瑗)</a>
+      <p>在左侧。。。。</p>
     </span>
   </div>
   
